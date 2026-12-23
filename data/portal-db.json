@@ -1,0 +1,523 @@
+{
+  "passwords": {
+    "CHEG10301E": {
+      "salt": "6e2902024a9188ed5b6184e4653c043c",
+      "hash": "6d7ca2ae19935b233b42f497f62c32d7a443eb6361b2e7ba1054b878f34fa872088ce1e912d3c8675a2ae7f3a5ad17a5adfbd0d17b4f2ff15442fb87a14f906f",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:32:05.390Z"
+    },
+    "CHEG04256A": {
+      "salt": "d3d4f22b3b7b3a16de5f44cc5abc5db6",
+      "hash": "2fae86a94b68a87070e0ae692e3e851f776084c40df936e7def66859d8a2dff31356cd341802ac5aa2e6a17c81cc7fa5c7946df83d613d9208b999e5b38146d8",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.191Z"
+    },
+    "CHEG06733G": {
+      "salt": "b93032fa91ff29d6ce02656135eee05d",
+      "hash": "f50240c8bcbcebff1c4c4e7adfd16db48c9870358240cc3bac4fc7473ed6f666651b08d8e014c5f3679357a79a2707f5186e3e98d8614afd08d59f15a7ebfd96",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.239Z"
+    },
+    "CHEG11894B": {
+      "salt": "a3eb01a356940e2ed596df4769c006bb",
+      "hash": "54c64e1efab4f488d774c806e7d637361399dccbfe1d449fc5683873f8fbd77185279c7df5907656ea3eac56ce652a69d9ea5cbbaea0c48c89d2ac3ec3a6d628",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.289Z"
+    },
+    "CHEH05073F": {
+      "salt": "509c7c1e5205cfbc3e59981bb42083bf",
+      "hash": "d4dfa88f80792f4723169875820dea26a0528654c5a73ba3d03ccbd14252c937e9303b5542b5cdc48fde7fc78b116a9747b29cdee96b3277df38caa021b53ede",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.336Z"
+    },
+    "CHEG10159C": {
+      "salt": "2374357ade3371c32c33d5030561a55a",
+      "hash": "e113a106b51fcdf235854b30e4d459ed17cc199d4bc2b3fe846b43dc9d6f42d7227289635c9c53ba690cd492169d6f28a6f070048d9f89d91d0643cdf8f98f91",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.385Z"
+    },
+    "CHEC07968C": {
+      "salt": "dd1641171221dae2bf8fce6303ca8794",
+      "hash": "f8a598de77a45ce02f52fde597a02c2fb5a80e7a4a5e8a8b8c0ffd8984e98303b0466fbe28c4c5a184b286edd698c8006231477ebfd567b2f19e05e9bd10e892",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.436Z"
+    },
+    "CHEG04282F": {
+      "salt": "b70ccd40a26596058fec79a0ac527c8c",
+      "hash": "45967f833fca4a51e75985fd170371fdf8c226cc69d8222b79fb76361dd8ecdc92796fb85d79cae6ff6a3a8bf0e8533932b3e2236b105cc3a8cdc35e9c7d5c2c",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.483Z"
+    },
+    "CHEH03793G": {
+      "salt": "ffb9739ce44057de3652e74ab6874e29",
+      "hash": "6ce9f8bf523d7e7de2ab068a5377f15e394430ff36a80bb4d4cebc72c20406df8b71e661432c40954b14eaaba954a129d64f68e9b163cd98746a7764552ff30e",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.530Z"
+    },
+    "CHEG09417C": {
+      "salt": "0cf440b7a1323fd7b3265957ec820ff1",
+      "hash": "3d6a224d93b9f6cefc7750ecdad7546c5ea895f636619e65228f328bd0cbd91cf7c23f87a1ba5f6599b40bf600062380b2a8368ee62c2923c607e54d794c1a68",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.578Z"
+    },
+    "CHED14201F": {
+      "salt": "c3aed7bc2c63056a8683b71c319777da",
+      "hash": "0c53d5d0986eca2919abd254bb3bac5aa6c3514788d89ec672674834fb747706193b9b1e348e0f24ac7f88caf141cd69411a6811161a535ece35d143c4cf7295",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.624Z"
+    },
+    "CHED14173F": {
+      "salt": "ff3d96c29cfae9b1c67ccf426072b9ed",
+      "hash": "f03c00d09b0aebe52c7606e21ae7605b2b97d1f224b5640e4764298022b3ef27a94bd3c46f40df308fce9255c4d024da1bf50a1b461aaa2a8755fce3411b8a94",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.670Z"
+    },
+    "CHED14157D": {
+      "salt": "fa46b89ff638f689460f64e4dcc0e804",
+      "hash": "2a8e93ea4f301453d3b920ca35ffd79e01dd8c6c22faa37e3d6b87ff90fbdb0fd92acf07aa7e6d4368aee00f5d08f2af6c9c2c565ee9187778a3c59f5e63e793",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.719Z"
+    },
+    "CHEG09601E": {
+      "salt": "e6bfb99f9f7ef90336f3b21acab5286f",
+      "hash": "0a200e0e2e9306a6098c011e7133cb9f6e5dcbbeb51ca2677e61cbd1307b2ac2248d7da2c29a3577e593d0ae55c8e6e1cb9f2949a8aa44897268dff67f4ebb9c",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.767Z"
+    },
+    "CHEG14058C": {
+      "salt": "1499b6c1c5e23d1c37ced01b8d97b2ca",
+      "hash": "1e1b6586869c3d42ea4e0a9f7abf211dc905347248407e1a128089bb4ed58979eed3606aaa05a96b329c6afbe0afbabb590c94db82218a466c347960641b46dd",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.814Z"
+    },
+    "CHEH05077C": {
+      "salt": "9abac93b1acbd4b0bcd06b3aabdc915c",
+      "hash": "22de6b83a464be51d0a4d04a945c78fa4db98591b1b5d2a6eaf641d82d743ebd0944a88dde69238eaf707cbae97eb850de550cd694ade7e78f2b5dacba547d79",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.860Z"
+    },
+    "CHEG12269F": {
+      "salt": "7dfaf05a7a51dbbd17f3a72793462eea",
+      "hash": "6b773a8b4b5b469467ff4100bf4a7cbeeea01875858f5727ea1826e7a32234462ca6afcd40bef07db1d8d4c2655b68e1f4b73e5a0df396cb3a874a7506f49201",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.908Z"
+    },
+    "CHEG08692F": {
+      "salt": "1754979c328164590b0b6ebc2e1d6042",
+      "hash": "b2b5a1e1c4da1144362b2192359818dd3d2894e7ac088ad57aeed24f2608d31bfd36c044d65efac6012bdcf1d5befd9dde35e7a904f51b251a99fe768c8e1f46",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:27.955Z"
+    },
+    "CHEG11816A": {
+      "salt": "5670bf19c5763178ae60c318873a2e8c",
+      "hash": "5a6884c1e834b0814c7092dbd484a1cac46b1e5b20797481ab985ade7d998d04cfb091cc89b460587713193fa557b584a0afd92e6259d22c69739ab1ede72a7f",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.001Z"
+    },
+    "CHEG04235A": {
+      "salt": "fe87ae062de0a9a7dc9a22f7f7b40d13",
+      "hash": "1b57ea3420b41f938fb463f94b3a439f300bded231d8d144322825a610967041b1ce8ea366609ac340edc57857eb9c20a510c9780d2d839d8482fbc69751d327",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.049Z"
+    },
+    "CHEM14849C": {
+      "salt": "6b1d151dd564152cbdd2b113f8392a89",
+      "hash": "dc979e6422100f4d059cce92d8c396c674ab1fe5aa961f19c337a38d303edbd4c8c95c687ef96629413394636f7ef227c63c576abb4e8f514b3f48cd3d0533e0",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.101Z"
+    },
+    "CHEH05071D": {
+      "salt": "1964c9688ebb861ad0b32d0f76a2be79",
+      "hash": "f2267de3e300ca7b3a548a1cc8b5b783b2599f48a9c90a190b56500d7d92f88486b28c799a0bf2f91af4df637894d343980cdd8934f5125f56f6a7b50e5a0602",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.150Z"
+    },
+    "CHEH03820F": {
+      "salt": "e58e79742f71dbf0e85ad1daf6f58510",
+      "hash": "c38be22db911ac026994a8cc9462394077ce5f537ed34a74361064694e965ef06db9b565c03f8efb0dfe9c49f4b98b37873396c5956e39628c9bc8a6b7cc6e71",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.198Z"
+    },
+    "CHEG04404B": {
+      "salt": "3e265b03226d294e5317e530413f9379",
+      "hash": "c88da3c8bbfa5c37753fadce6226e4e383db78b76a26c501e3e71cd279f3377ba9e05d581eee511e703abf245a576d63b912b8c3d35ed518846c167b0d04c0a3",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.246Z"
+    },
+    "CHEH05082A": {
+      "salt": "133f98876a12735dd712a96d66ff0d24",
+      "hash": "a6a2eb0be7faf1fb12e538575cc5ef8582d16125a346782df3fef828621d88fe209cf26d5406c417acde24f66ab0754d4fd5184aba6c5cc96f3f10614adf837e",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.295Z"
+    },
+    "CHET11604F": {
+      "salt": "32f77ad3861427c243fa57d1084d1123",
+      "hash": "2dc0d4e746dc45a6196e9532f9aac64ee21ac5813b79941f2b7ecd4ccb28f2b7cf8978a4f0b8230929749d6f6a344de70f16f661865b70f292445d4581473c51",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.343Z"
+    },
+    "CHEA06536F": {
+      "salt": "e7863087cf7ba4c02d6d1913e3f86be4",
+      "hash": "c7ee7b9f37b635d8817dd736a46edd3a1c510a573ad13f8a5cefe22b3750cffdc73f038186327d21ed94d9061882f058964180fc9acc08a3fba88031fd9bd287",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.392Z"
+    },
+    "CHEG04393E": {
+      "salt": "b9cc54c28145e0c43890fa675ebf10cd",
+      "hash": "d1c50a0d5ed103886eee70519d51c843e7b8a14ceee01a5b0314f7ddead3fea44e11b3dbd224db3001804cd3c675901ee41637ddc3187b2fa78b62346f497c03",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.438Z"
+    },
+    "CHEH05072E": {
+      "salt": "89bb165a96b4126e85432c617806f9aa",
+      "hash": "d34587985756bf13db0341ecf0f300dc98f695516230a33d63daa1313abea3a47203fec3efc715051f67035839c9afb4dc6c0981ab61e532f46f4ae046738197",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.486Z"
+    },
+    "CHEM14751C": {
+      "salt": "9a4880e4a550cb0cdbb734dab703a28a",
+      "hash": "5d6216355fb41c69fb2f756d67c0b3c62c11a286b2ad64cebe9c572b63782a82df9591f7894ac511fd561135b50f9696bf724c2501cbc0299a15b63be45e5cc3",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.533Z"
+    },
+    "CHEG07905C": {
+      "salt": "8e814dd02d2cda062db0b72bf96284ea",
+      "hash": "3ab172422018637da82ef1c3b7cef81d0057330792e91431b406837f582c3bd7bd2f6efbdfb996b9bf4a0927b5124a9958ef7a883cc46dd33ae43e0cfed262db",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.584Z"
+    },
+    "CHEG16567F": {
+      "salt": "4a5f1520c2a03e614e0f8691caabc5ed",
+      "hash": "8f2afefffdbae5c601bf68ab9b06c50df778e494d38960bcb839706e1fce9dfeb545683b53eea7513723ee671a7c2e59950cdade3070b8b70444086ebfafd2e2",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.633Z"
+    },
+    "CHEG04397B": {
+      "salt": "7d9c9ef8b5564f0f41c0fd11e25340eb",
+      "hash": "5222a4f1b4693b516cc4d8e637048f10743d4529214c0ddaa1c98159e0ed4f335dd6191125e72d06fed1933fb62555a3127fde2c655fd4250f61314bce8d5b9b",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.697Z"
+    },
+    "CHEG07107C": {
+      "salt": "c99cc6c2ccaab4b7811cf1e339916215",
+      "hash": "43abd742e69074112c59b1a3e3bc9021df386cb32d5d350b53c7a74d04ea386401110a2bd8ee1488221d1957bce203b0021ca7cfba3f234037197434a418e112",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.744Z"
+    },
+    "CHEG07096F": {
+      "salt": "ae3c082a02ebf497260342b5eeac42d0",
+      "hash": "62df47e7c8cae83d33fab7c0a4a4dbd8c49afc1a436f6fac5c111bcaa33a136b6bc05c785e8aef282a42af250775c2f538f135693778bcd2416a031c1f437ecc",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.791Z"
+    },
+    "CHEG04408F": {
+      "salt": "c24577eb67ad5b81bb70d07bd0563392",
+      "hash": "498608b90b9e4554e51e75591bd6f06388c349418f13fd61ce14a4f3f03bed970802ebafaa514d5ffdef333a159fc8efd94d96f5e788448a397e393b9b9b1f64",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.839Z"
+    },
+    "CHEG12992A": {
+      "salt": "5386b76b6af695bebfd7faedb9e55e61",
+      "hash": "48b8bfb68fc04ec356e2d4dfbc950a00b4bb5d1117304470e72d9058865c1011454742a520f8233a8c94cd4451287aafe6b2cf3200204b16171624c87535605c",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.885Z"
+    },
+    "CHEG04391C": {
+      "salt": "1949f2095921be3db3e937140061a0df",
+      "hash": "0bbd66fb502b37fc0aa11279fd0ba6e01d4ff4c44ba8a77bd72988b31855d7cd7bf4b2daa197ab4d682a0da5f9d4187d9b4ad0c93bfe3eb9da18ab873cd121cd",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.932Z"
+    },
+    "CHEG04407E": {
+      "salt": "04d45e6a7d589fd22becbf2e09e1509a",
+      "hash": "a7c1c51f061d0fe439d51413777ce9ca855e19c202e209cc264ea2f07b0d7a05916edddc43b7eac5b6048cfa49891fdd39eca2a9614cd4893577846c90b33450",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:28.978Z"
+    },
+    "CHEG04236B": {
+      "salt": "8c123fca9c384114ca3f95ce84afa4e7",
+      "hash": "ed2ea49f8b2208ca50446f7833b1cecdd49f70bb5044f38f8638aa0f5874b70f538954889caea57cbdceb41d74926180be044270d70a78d8c11df4ad2e9fc95e",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.025Z"
+    },
+    "CHEH05086E": {
+      "salt": "ff15ace73eb9561acaf3c4f33388b6e3",
+      "hash": "63766b21cae172ca2f2a44617c15e68664f97da2c2b9085687789a4c4b0dfdd465a1b3445d802ff5710c2320827734c5daefc7b275e3371ba233385cf781c87f",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.075Z"
+    },
+    "CHEG07931A": {
+      "salt": "4e8bad7809346953ccb099af2d7ad768",
+      "hash": "e6693c478b1bec8aab1c66f5d4051d1a4ae65ff5bad3d7560ebc51c524a58f4506db5ef982d9a19b5c97f591aa9384430a8bc4960e469e6fcc5136e5e2bb1d0f",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.127Z"
+    },
+    "CHEH05093E": {
+      "salt": "74e9fce15fd70cf8a8899b94a5a4697f",
+      "hash": "db24123574f55cc5e286edc80d8ec690c4b2c42d1d6fc1a443984373cba460529da4984a459d5f374075af287b158e5d9a523c7ab7f3666ddb9393f173501dea",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.178Z"
+    },
+    "CHEG14115D": {
+      "salt": "49aeff01984b8f68680b38d548e1b411",
+      "hash": "acae77d397e12e7db3bb2d27dcf6f48d25984bacb88aed5cac1919725bf8c92eea2f3238ed2c80a0084205a0d27ab3ab7d33c7a3470cc64e634dd56dc0dc495e",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.225Z"
+    },
+    "CHEG06703E": {
+      "salt": "5da45ea3975864b2c7ab0d86c792dd97",
+      "hash": "929c2fff6e6d7f15480f22e9815b588d28154f2c43d73dc0bbc2f9af4b8390e9374c5374b02d0e562b1d1decb43c559554ff5ddd04dc375a5a381e7f8a0f3876",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.284Z"
+    },
+    "CHEG14011E": {
+      "salt": "6c78dd8f72a36c624115c465f090ac72",
+      "hash": "02d9cd44f8e1072c2a9fee440b46db4a7eb04de835284c5b145213ace8ebdb8c71b8c851cad32224dd45ac2fd2e801bd82883496c9ed9d8ed9b35b17d091fbca",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.336Z"
+    },
+    "CHEG06676F": {
+      "salt": "a1877734df429d7a6df2544dd400b537",
+      "hash": "c1cd48ccfc01aedfbf2f982b9a11878f20d314a9a3e8ba80c9c55af15b174c2f14724f2d0e0d478e149d0e0dff469bd0d7bcbcad025588bd9ad7b63e651c5ae2",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.385Z"
+    },
+    "CHEG11896D": {
+      "salt": "171ff108483b4fe5f69c0274f0c2332e",
+      "hash": "02323f6dc7c9f43e2a2dd37de96037254acc2689510bfc042ba1b949f81047c1f102c671db217825bf3d755d9e4ef0c4d1e058282b3c997b16ac640ec8506448",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.432Z"
+    },
+    "CHEG23292D": {
+      "salt": "afaef45db36c848f1d7404c906ee246e",
+      "hash": "d32ac6641e3799645e73e17d908013a4a9b54a008e959fa4a6afa47d8d2861b3bf8908a276ebec05d43bdefd004c0503d303a750a7191152b780cd04550accff",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.480Z"
+    },
+    "CHEG11802A": {
+      "salt": "05bbaa790ff419028ebce02da1a3b4f9",
+      "hash": "07cfbb4bf970f4ccf20f62a02a52b2cd35885acb5e2a3fc4469a143e6433ceb7c5264decfdf3f9ca0c26f1809b33978c6e381b92e8dff110433e148315cd8d18",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.527Z"
+    },
+    "CHEG13885E": {
+      "salt": "4c46964ab4e6039741edf3a60b737647",
+      "hash": "6eb1f7a61240e50a8a212f5edd4ca5f128de4509c5bf2c1ffda8413b274be5118524d5f2cce8096a3dad3bac75298826cf1dbdbe555bdc79ce72ed429b017640",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.575Z"
+    },
+    "CHEG07156C": {
+      "salt": "f124cd412413c7aff3149fd2f27abbc3",
+      "hash": "8b9acb98209a52db14d536e32ffc327d3551779e3bcba30b2271554172cf6c9a16f7754c8ba5987f3d0f9dd5f2898be03247551564f65e360f4d9e40919aa91c",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.622Z"
+    },
+    "CHEG11800F": {
+      "salt": "d3d4bd1c6c1f559a224ecd57a0e8e4f8",
+      "hash": "e28091fa44118bc205d74cdc69ca3a23e59f530362a28600e7ce3050a25fede8ff09374a547d7c377bd844160de057888f95bcb7709801138ef68327606f462c",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.669Z"
+    },
+    "CHEG04289F": {
+      "salt": "3f0022ada4a2215626195c06417c086a",
+      "hash": "108c6ff3d94067f059cf0d200619093e347ce9f7f873a20f8ec119796985b30ae0bc5f608d88c46d63bf83d063d08d6c53d0a6c3bf1cc97f437f76c1c2de9486",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.716Z"
+    },
+    "CHEA06564F": {
+      "salt": "1d7ccaaba7809e2e75379d17533091c7",
+      "hash": "b261473313e3d54eb29331f707b7a7097bd864c69a4a69487824306a931acfcfa9e927ac2f837114d6be8d1e311571bd0c040326105f129187f6f7e4a8421268",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.763Z"
+    },
+    "CHEA06552A": {
+      "salt": "55167970e82fa1ea6c0a0209776bc754",
+      "hash": "efc6cd70c0d36a4bb04ff62f4974c12bdaf1e1f1d6009f79dd0783d6a279399a6f18afd9a0a315aef031a4e87675cc605bdded4ad53c502cf63800ee5226cc51",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.809Z"
+    },
+    "CHEG04254F": {
+      "salt": "8af6b159236ab88e59b434bdc6491a41",
+      "hash": "bfef453a24521be4e883fb5e1609dc3d40f0fdbd2ec927188b4f5b970ec95b17a902ee462cd309a065a535568af4b4de53bef0919a5586106930f471531c52f7",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.856Z"
+    },
+    "CHEG16677D": {
+      "salt": "db6a91183aca89730ce823dd84811b30",
+      "hash": "a2b14449e3e3f3b7fd133f6c4388aae001f8c30f2812efc506919dd585455bc5a04f17f54d4b0dc33ef016680f66bfd41916c016c3cc54351d6810a6c4e09c9c",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.902Z"
+    },
+    "CHEG11847D": {
+      "salt": "f97cb09aab01a4338daec2b8fdac8770",
+      "hash": "d66dd45602ec9eec54ca3b9ac364b0d98cc05101b56ac40189d833d018435e049854ae71bba1b4495b03672831d8d948f3f50eaa51aad6f03319250fb4f4340e",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.949Z"
+    },
+    "CHEG06594A": {
+      "salt": "83bc565b798fb45791c0d55d6e2fd1e0",
+      "hash": "c200051b58c1e5969ca1d94f1d2dd4754716e8064b3e7e639135c1143c61e32969d8318f755842b55bdd0f624b634b245bf3b3604a59ec0685bf556a9762f037",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:29.995Z"
+    },
+    "CHEG09864B": {
+      "salt": "e1d94184c969e7aca80f2456576ceced",
+      "hash": "26ff19fcf25fe415b72b0a9b9c046231902414a4760dd56a4e2c35ef38069ee22e01fa97b83c9ab50ec65a3d03f29534a4a10d83e32ac2580951a304c151ca7a",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.042Z"
+    },
+    "CHEG07374D": {
+      "salt": "66d9c9ec114ff8166615f3aa034b0246",
+      "hash": "c8e3ea8034d3101d484e4fdeb719001d6c468d976dcb10c9e25c36277c96828adc10443b50d0ef5c4eeb5a3153fc13a582baf1ef15a2f9b1b4bc285552a0e6f2",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.089Z"
+    },
+    "CHEG10824C": {
+      "salt": "7a97774e884c09dfd4b19103e717f229",
+      "hash": "42430cb8771c4fb0ccadfa7469d9e8a57dec91489fa0bdb318ccb32c8548b6f557727b649474cfd82145b2456fb1c44e68d6525bceac26f01f6f0fb1a7ea4947",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.135Z"
+    },
+    "CHEG11813E": {
+      "salt": "bd4fccd137c2ab80bf5721fc8ef496fa",
+      "hash": "966851c64d8210a7f9af0c627baa64aee89703b53d3396252a9eff660be17316b3bf43de7eb35c39a38b50f93ffd3068d9fe524ebc861e6f3bf0a8ddb34735dc",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.183Z"
+    },
+    "CHEH05076B": {
+      "salt": "fd0697cd24fe2e425bfce275fd8e7606",
+      "hash": "2960b5b9066c859315bc9ad30d9c60115a1834e2b38939fd46cd3d39d179360259e3c4dfac067ade3be53c73fe1a224313937c662bc16b262df9d69f0725b06f",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.235Z"
+    },
+    "CHEH05102G": {
+      "salt": "c0ade000c3e75077c84d3b6d685b69c5",
+      "hash": "eb980a214bce163a22b4b0275a2116418b2db6fb7ad7c876ac95c3820e82f890aee5fd5789e2a97a43210aac12bcc9ae5414b8ffda9a803f6e2b6f41663c08ba",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.282Z"
+    },
+    "CHEG15570C": {
+      "salt": "df8b609ad7c11411b9ce635b19da35d3",
+      "hash": "ca433022fb1561d0e1d154ce63d40d0faeccb998da479349632650cb48b00c3c1f4dfc1131c5ba51474ff98ad37ff829416a94642845174b41af1d7f1ecd881c",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.329Z"
+    },
+    "CHEG04436F": {
+      "salt": "fedae999a30788cb57adc083f8ba42c4",
+      "hash": "65c7d38f8a98b2f02d6264f15e4e88db0b8ac1d7b3652367d50e0bae17c8da3bc89b62d609f2cee7f26f1f1433262b13f36694edf4a411d50e9a39cd71e4b2da",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.376Z"
+    },
+    "CHEG11895C": {
+      "salt": "8d335dfc5bff6fe842557b4b55d8d92e",
+      "hash": "263199e12c6d05a0d9abfc416f9b576bdf7ce1fffc7288163890ef8618e99a385bcf6431143b1790e3f6ed7bfbd89dc061d4e6afac0d9e704860f66a92948565",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.423Z"
+    },
+    "CHEG05969F": {
+      "salt": "b812dafef1517dce88a02a85e12f26dd",
+      "hash": "8639a5d68925cd84b18f066605f7852e0c6b5daf7b0608ee6649e2b2bbee78ffb1ad0036aad2f95ff516af0c8d34c34334d70cea6ce12eca68999e615a60de1f",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.469Z"
+    },
+    "CHEG07157D": {
+      "salt": "d543954a1d8f7338a34e19b208aeb856",
+      "hash": "6dd7e5ddc14389ee2ef222f54cbe5e4e5071b7f867782c706311a9cde15805d951ccde1d13a2821f6b8c9702ee045b927f171f035a6d162f6e25cbcee9528cc4",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.515Z"
+    },
+    "CHEG04237C": {
+      "salt": "540e8e61f18bbd7566e1fbd961c618ed",
+      "hash": "5f73b1f1472ea3174a4f651d6b0ab01f974da9686d7d045063ca50ae7e41a335e920b1b10adaa5b8991474eacf860a0e8bff11020881a7b851a057b27e21929c",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.561Z"
+    },
+    "CHEA13900F": {
+      "salt": "128021e06d2ba1fbe72cff73c026a588",
+      "hash": "d79b703fc7174cfa55a1e78c588600a2d8058001cc1e9dafb44dd5270b53108280af776a4c227e084b094e7693b94fe58976ae482f5c9d3b98b67ffd31d3694b",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.608Z"
+    },
+    "CHEA13313G": {
+      "salt": "d30533e30820728b82962dedef758518",
+      "hash": "833d09a289cf32423cb6159ec3b0490018a550da39d6aba39608409b01e181b0709dfd0275a6e10c9014a450eaa604242b1389f2be95a49448f4746cea8b95ff",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.654Z"
+    },
+    "CHEG15569B": {
+      "salt": "151627b7fd34f2f86af50e60134cbf42",
+      "hash": "fe34cd2c326710ef29d0bf7593c096506d8b50f13867a5e45cf94a589c956aed1fec6750eb8d1bf3ebd17f897c515ccaeda88e71557ec72bbccf225c0852057d",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.701Z"
+    },
+    "CHEH05075A": {
+      "salt": "7eb6fb3cd1a163a0fd2a3073e3ee6214",
+      "hash": "ffba2008f467a892318b28e128fb68424129ab88c2efea3cd70616932abeb2c93fe266a78cce8c4d67483236211baedaa90f6a5456aa2a280c6dd72603c084a7",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.746Z"
+    },
+    "CHEG11923C": {
+      "salt": "bb8b05a714a8fc85fd22ca5ccbe9c386",
+      "hash": "99203a9b8abf22a44d35d1f5894779902dbc7a5129a1dafb6e4cb9df079bad7545127d3b84b17eaa2d1a43c02eb3764000599b40582c6c79abf711cda6f15476",
+      "isDefault": true,
+      "updatedAt": "2026-12-23T06:17:30.793Z"
+    }
+  },
+  "status24Q": {
+    "CHEG10301E": {
+      "FY 2026–27": {
+        "Q1": {
+          "filed": false,
+          "files": [],
+          "updatedAt": "2026-12-23T06:32:05.306Z"
+        }
+      }
+    }
+  },
+  "statusForm16": {
+    "CHEG10301E": {
+      "FY 2025–26": {
+        "issued": false,
+        "partA": null,
+        "partB": null,
+        "updatedAt": "2026-12-23T06:32:05.323Z"
+      }
+    }
+  },
+  "announcements": [
+    {
+      "id": "ann-1",
+      "text": "Available Form 16 Fy 2024-25",
+      "badge": "Form 16",
+      "createdAt": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "id": "ann-2",
+      "text": "Available Form 16 Fy 2025-26",
+      "badge": "Form 16",
+      "createdAt": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "id": "ann-3",
+      "text": "Q1 Last date July-31",
+      "createdAt": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "id": "ann-4",
+      "text": "Q2 Last date October-31",
+      "createdAt": "2026-04-04T00:00:00.000Z"
+    },
+    {
+      "id": "ann-5",
+      "text": "Q3 Last date January-31",
+      "createdAt": "2026-04-05T00:00:00.000Z"
+    },
+    {
+      "id": "ann-6",
+      "text": "Q4 Last date May-31",
+      "createdAt": "2026-04-06T00:00:00.000Z"
+    }
+  ],
+  "supportNotes": [],
+  "pdfOwners": {}
+}

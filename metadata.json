@@ -1,0 +1,6 @@
+{
+  "name": "TDS Portal",
+  "description": "Government-style portal for managing Form 24Q quarterly TDS returns and Form 16 (Part A & Part B) certificates across 77 Tamil Nadu schools and offices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
